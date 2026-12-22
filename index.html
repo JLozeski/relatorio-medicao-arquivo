@@ -23,7 +23,7 @@ button,.add{font:14px sans-serif;padding:7px 12px;margin:6px 4px;cursor:pointer;
 <h2>CONCLUSÃO</h2><div class="r" id="res"></div><div class="r">Observações<textarea id="obs" rows="4"></textarea></div>
 <section><h2>REGISTRO FOTOGRÁFICO</h2><div class="f" id="fm"></div><label class="add">Adicionar fotos<input id="up" type="file" accept="image/*" multiple style="display:block;border:0;margin-top:6px;max-width:100%"></label></section>
 <p style="margin-top:20mm;text-align:center">______________________________________<br>Responsável pela medição</p>
-<p><button onclick="print()">Gerar PDF</button><button onclick="limpa()">Nova sala</button></p>
+<p><button onclick="print()">Gerar PDF</button><button onclick="limpa()">Apagar</button></p>
 <script>
 const $=i=>document.getElementById(i),K='medicao-arquivo';
 ['Cidade','Prédio','Sala','Data','Nome','Telefone'].forEach(n=>$('cab').insertAdjacentHTML('beforeend',`<label>${n.toUpperCase()}:<input class="s"></label>`));
